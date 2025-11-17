@@ -1,0 +1,279 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "TechCorp Solutions",
+      "industry": "Technology",
+      "location": "San Francisco, USA",
+      "employees": 1250,
+      "founded": 2010,
+      "description": "Leading provider of enterprise software solutions",
+      "website": "https://techcorp.example.com",
+      "revenue": "$150M"
+    },
+    {
+      "id": 2,
+      "name": "Global Finance Group",
+      "industry": "Finance",
+      "location": "New York, USA",
+      "employees": 3500,
+      "founded": 1998,
+      "description": "International investment and banking services",
+      "website": "https://globalfinance.example.com",
+      "revenue": "$500M"
+    },
+    {
+      "id": 3,
+      "name": "HealthPlus Medical",
+      "industry": "Healthcare",
+      "location": "Boston, USA",
+      "employees": 850,
+      "founded": 2015,
+      "description": "Digital health platform and telemedicine services",
+      "website": "https://healthplus.example.com",
+      "revenue": "$75M"
+    },
+    {
+      "id": 4,
+      "name": "EcoEnergy Inc",
+      "industry": "Energy",
+      "location": "Austin, USA",
+      "employees": 620,
+      "founded": 2012,
+      "description": "Renewable energy solutions and consulting",
+      "website": "https://ecoenergy.example.com",
+      "revenue": "$95M"
+    },
+    {
+      "id": 5,
+      "name": "RetailMax",
+      "industry": "Retail",
+      "location": "Chicago, USA",
+      "employees": 5200,
+      "founded": 2005,
+      "description": "E-commerce and retail management platform",
+      "website": "https://retailmax.example.com",
+      "revenue": "$320M"
+    },
+    {
+      "id": 6,
+      "name": "EduTech Academy",
+      "industry": "Education",
+      "location": "Seattle, USA",
+      "employees": 450,
+      "founded": 2018,
+      "description": "Online learning and educational technology",
+      "website": "https://edutech.example.com",
+      "revenue": "$45M"
+    },
+    {
+      "id": 7,
+      "name": "AutoDrive Motors",
+      "industry": "Automotive",
+      "location": "Detroit, USA",
+      "employees": 2800,
+      "founded": 2008,
+      "description": "Electric vehicle manufacturing and autonomous driving",
+      "website": "https://autodrive.example.com",
+      "revenue": "$280M"
+    },
+    {
+      "id": 8,
+      "name": "CloudNet Services",
+      "industry": "Technology",
+      "location": "London, UK",
+      "employees": 980,
+      "founded": 2014,
+      "description": "Cloud infrastructure and hosting services",
+      "website": "https://cloudnet.example.com",
+      "revenue": "$120M"
+    },
+    {
+      "id": 9,
+      "name": "FoodHub Delivery",
+      "industry": "Food & Beverage",
+      "location": "Los Angeles, USA",
+      "employees": 1500,
+      "founded": 2016,
+      "description": "Food delivery and restaurant management platform",
+      "website": "https://foodhub.example.com",
+      "revenue": "$180M"
+    },
+    {
+      "id": 10,
+      "name": "MediaStream Plus",
+      "industry": "Entertainment",
+      "location": "Los Angeles, USA",
+      "employees": 720,
+      "founded": 2017,
+      "description": "Streaming platform for movies and TV shows",
+      "website": "https://mediastream.example.com",
+      "revenue": "$110M"
+    },
+    {
+      "id": 11,
+      "name": "SecureBank International",
+      "industry": "Finance",
+      "location": "Singapore",
+      "employees": 4200,
+      "founded": 1995,
+      "description": "Global banking and financial services",
+      "website": "https://securebank.example.com",
+      "revenue": "$650M"
+    },
+    {
+      "id": 12,
+      "name": "GreenFarm Agriculture",
+      "industry": "Agriculture",
+      "location": "Iowa, USA",
+      "employees": 380,
+      "founded": 2011,
+      "description": "Sustainable farming and agricultural technology",
+      "website": "https://greenfarm.example.com",
+      "revenue": "$55M"
+    },
+    {
+      "id": 13,
+      "name": "BuildTech Construction",
+      "industry": "Construction",
+      "location": "Dubai, UAE",
+      "employees": 1850,
+      "founded": 2007,
+      "description": "Commercial and residential construction services",
+      "website": "https://buildtech.example.com",
+      "revenue": "$220M"
+    },
+    {
+      "id": 14,
+      "name": "PharmaCare Labs",
+      "industry": "Healthcare",
+      "location": "Zurich, Switzerland",
+      "employees": 950,
+      "founded": 2009,
+      "description": "Pharmaceutical research and development",
+      "website": "https://pharmacare.example.com",
+      "revenue": "$185M"
+    },
+    {
+      "id": 15,
+      "name": "TravelGo Adventures",
+      "industry": "Travel & Tourism",
+      "location": "Bangkok, Thailand",
+      "employees": 520,
+      "founded": 2013,
+      "description": "Travel booking and tour management platform",
+      "website": "https://travelgo.example.com",
+      "revenue": "$68M"
+    },
+    {
+      "id": 16,
+      "name": "DataScience Pro",
+      "industry": "Technology",
+      "location": "Bangalore, India",
+      "employees": 680,
+      "founded": 2016,
+      "description": "AI and data analytics solutions",
+      "website": "https://datasciencepro.example.com",
+      "revenue": "$92M"
+    },
+    {
+      "id": 17,
+      "name": "FashionHub Retail",
+      "industry": "Retail",
+      "location": "Paris, France",
+      "employees": 1100,
+      "founded": 2010,
+      "description": "Online fashion marketplace",
+      "website": "https://fashionhub.example.com",
+      "revenue": "$135M"
+    },
+    {
+      "id": 18,
+      "name": "SportsPro Equipment",
+      "industry": "Sports",
+      "location": "Munich, Germany",
+      "employees": 420,
+      "founded": 2014,
+      "description": "Sports equipment manufacturing and distribution",
+      "website": "https://sportspro.example.com",
+      "revenue": "$62M"
+    },
+    {
+      "id": 19,
+      "name": "InsureTech Solutions",
+      "industry": "Insurance",
+      "location": "Toronto, Canada",
+      "employees": 890,
+      "founded": 2015,
+      "description": "Digital insurance platform and risk management",
+      "website": "https://insuretech.example.com",
+      "revenue": "$105M"
+    },
+    {
+      "id": 20,
+      "name": "LogisticsPro Network",
+      "industry": "Logistics",
+      "location": "Hong Kong",
+      "employees": 2100,
+      "founded": 2006,
+      "description": "Global logistics and supply chain management",
+      "website": "https://logisticspro.example.com",
+      "revenue": "$245M"
+    },
+    {
+      "id": 21,
+      "name": "CyberSafe Security",
+      "industry": "Technology",
+      "location": "Tel Aviv, Israel",
+      "employees": 340,
+      "founded": 2017,
+      "description": "Cybersecurity and data protection services",
+      "website": "https://cybersafe.example.com",
+      "revenue": "$48M"
+    },
+    {
+      "id": 22,
+      "name": "RealEstate Ventures",
+      "industry": "Real Estate",
+      "location": "Miami, USA",
+      "employees": 650,
+      "founded": 2012,
+      "description": "Commercial and residential real estate development",
+      "website": "https://realestate.example.com",
+      "revenue": "$175M"
+    },
+    {
+      "id": 23,
+      "name": "SmartHome Technologies",
+      "industry": "Technology",
+      "location": "Seoul, South Korea",
+      "employees": 580,
+      "founded": 2015,
+      "description": "IoT and smart home automation systems",
+      "website": "https://smarthome.example.com",
+      "revenue": "$78M"
+    },
+    {
+      "id": 24,
+      "name": "BioTech Innovations",
+      "industry": "Healthcare",
+      "location": "Cambridge, UK",
+      "employees": 430,
+      "founded": 2016,
+      "description": "Biotechnology research and medical devices",
+      "website": "https://biotech.example.com",
+      "revenue": "$65M"
+    },
+    {
+      "id": 25,
+      "name": "GameDev Studios",
+      "industry": "Entertainment",
+      "location": "Tokyo, Japan",
+      "employees": 290,
+      "founded": 2018,
+      "description": "Video game development and publishing",
+      "website": "https://gamedev.example.com",
+      "revenue": "$42M"
+    }
+  ]
+}
